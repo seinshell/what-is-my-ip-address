@@ -1,0 +1,24 @@
+{
+  "AZ": "Azerbaijan",
+  "TR": "Turkey",
+  "US": "United States",
+  "GB": "United Kingdom",
+  "RU": "Russia",
+  "DE": "Germany",
+  "FR": "France",
+  "CN": "China",
+  "IN": "India",
+  "JP": "Japan",
+  "CA": "Canada",
+  "UA": "Ukraine",
+  "UZ": "Uzbekistan",
+  "KZ": "Kazakhstan",
+  "GE": "Georgia",
+  "IR": "Iran",
+  "IQ": "Iraq",
+  "AF": "Afghanistan",
+  "AL": "Albania",
+  "DZ": "Algeria",
+  "AM": "Armenia"
+  // ... tam siyahını buradan genişləndirə bilərsən
+}

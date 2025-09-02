@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>What's my IP Address?</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="https://tools.divcorporation.com/favicon.ico">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+  <h1 class="mb-5">What's my IP Address?</h1>
+  <div class="container my-6">
+    <div id="main">
+      <p class="center big">Your IP address is</p>
+      <h2 class="mb-4"><i class="fas fa-globe"></i> <span id="ip"></span></h2>
+      <p><span class="badge bg-primary big">Internet Service Provider</span></p>
+      <p class="mb-5"><i class="fas fa-server"></i> <span id="isp" class="big"></span></p>
+      <div class="row">
+        <p><span class="badge bg-primary">City</span></p>
+        <p class="mb-5"><i class="fas fa-city"></i> <span id="city"></span></p>
+      </div>
+      <div class="row">
+        <p><span class="badge bg-primary">Region</span></p>
+        <p class="mb-5"><i class="fas fa-map"></i> <span id="region"></span></p>
+      </div>
+      <div class="row">
+        <p><span class="badge bg-primary">Country</span></p>
+        <p class="mb-5"><i class="fas fa-map-marker-alt"></i> <span id="country"></span></p>
+      </div>
+    </div>
+    <div id="map-box" class="map-box mb-5"></div>
+    <div id="error"></div>
+  </div>
+  <footer>
+    <p class="author">
+      Author: <strong>DIV Corporation, Huseyn Ismayilov (Founder)</strong><br>
+      Demo: <a href="https://tools.divcorporation.com/ip-lookup" target="_blank">tools.divcorporation.com/ip-lookup</a>
+    </p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
